@@ -1,0 +1,111 @@
+body {
+  background-color: #393E46;
+  transition: background 0.6s ease-in-out;
+}
+
+.container {
+  width: 85%;
+  margin: auto;
+  text-align: center;
+}
+
+.dice {
+  text-align: center;
+  display: inline-block;
+  margin: 20px;
+}
+
+h1 {
+  margin: 30px;
+  font-family: 'Lobster', cursive;
+  text-shadow: 5px 0 #232931;
+  font-size: 5rem;
+  color: #4ECCA3;
+  transition: color 0.5s ease;
+}
+
+p {
+  font-size: 1.5rem;
+  color: #f1f1f1;
+  font-family: 'Indie Flower', cursive;
+}
+
+img {
+  width: 150px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.3);
+}
+
+footer {
+  margin-top: 5%;
+  color: #EEEEEE;
+  text-align: center;
+  font-family: 'Indie Flower', cursive;
+}
+
+/* Buttons */
+.buttons {
+  margin-top: 30px;
+}
+
+button {
+  font-size: 1.1rem;
+  padding: 10px 20px;
+  margin: 8px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-family: 'Indie Flower', cursive;
+  transition: all 0.3s ease;
+}
+
+#rollBtn { background: #4ECCA3; color: white; }
+#resetBtn { background: #e74c3c; color: white; }
+#themeBtn { background: #f39c12; color: white; }
+
+button:hover {
+  transform: scale(1.1);
+  opacity: 0.9;
+}
+
+/* Dice Shake Animation */
+.shake {
+  animation: shake 0.8s;
+}
+
+@keyframes shake {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(15deg); }
+  50% { transform: rotate(-15deg); }
+  75% { transform: rotate(15deg); }
+  100% { transform: rotate(0deg); }
+}
+
+/* Player name inputs */
+.name-inputs {
+  margin-bottom: 20px;
+}
+
+.name-inputs input {
+  padding: 8px;
+  margin: 5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-family: 'Indie Flower', cursive;
+}
+
+/* Light Theme */
+.light-theme {
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+.light-theme h1 {
+  color: #2c3e50;
+}
+
+@media (max-width: 768px) {
+  h1 { font-size: 3rem; }
+  img { width: 100px; }
+  .dice { display: block; margin: 10px auto; }
+}

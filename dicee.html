@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Dicee Game</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Indie+Flower|Lobster"
+      rel="stylesheet"
+    />
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Dice Game 🎲</h1>
+
+      <!-- Player Name Inputs -->
+      <div class="name-inputs">
+        <input id="p1Name" placeholder="Enter Player 1 Name" />
+        <input id="p2Name" placeholder="Enter Player 2 Name" />
+        <button onclick="setNames()">Set Names</button>
+      </div>
+
+      <!-- Dice Display -->
+      <div class="dice">
+        <p id="player1Label">Player 1</p>
+        <img class="img1" src="./images/dice6.png" />
+        <p id="score1">Score: 0</p>
+      </div>
+
+      <div class="dice">
+        <p id="player2Label">Player 2</p>
+        <img class="img2" src="./images/dice6.png" />
+        <p id="score2">Score: 0</p>
+      </div>
+
+      <!-- Game Controls -->
+      <div class="buttons">
+        <button id="rollBtn">🎲 Roll Dice</button>
+        <button id="resetBtn">🔄 Reset</button>
+        <button id="themeBtn">🌙 Toggle Theme</button>
+        <button onclick="startAutoPlay()">▶ Auto Play</button>
+        <button onclick="stopAutoPlay()">⏹ Stop</button>
+      </div>
+    </div>
+
+    <footer>www 🎲 App Brewery 🎲 com</footer>
+    <script src="index.js"></script>
+  </body>
+</html>
